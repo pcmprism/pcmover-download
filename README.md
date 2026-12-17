@@ -1,5 +1,9 @@
 # PCmover 11.3.1015.1802 Download for Windows — PC Migration
 
+![version](https://img.shields.io/badge/version-11.3.1015.1802-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![installer](https://img.shields.io/badge/installer-checksums%20only-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 PCmover moves applications, files and settings from an old Windows machine to a new one, including programs whose installer is no longer on disk. It reads the installed application list, the registry entries behind it and the profile data each program writes, then recreates that state on the target. The transfer runs over a home network, a direct Ethernet cable between the two machines or a Laplink USB cable, and the selection step lets you drop folders or whole user profiles. An undo log records every change on the old PC so the transfer can be reversed.
 
 It does not move Windows itself: the target has to be a working installation. The tool carries the contents of a machine, not the operating system under them.
@@ -17,14 +21,6 @@ It does not move Windows itself: the target has to be a working installation. Th
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11 |
 | **License** | Trial |
-
-## Download
-
-| Package | Link |
-|---|---|
-| **PCmover** | [Download](https://www.laplink.com/pcmover) |
-
-The link opens the product download page, where the current build sits at the top. Nothing is repackaged or re-signed here.
 
 ## Works with
 
