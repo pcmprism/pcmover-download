@@ -9,7 +9,7 @@ PCmover moves applications, files and settings from an old Windows machine to a 
 It does not move Windows itself: the target has to be a working installation. The tool carries the contents of a machine, not the operating system under them.
 
 <p align="center">
-  <a href="https://www.laplink.com/pcmover">
+  <a href="https://github.com/pcmravel/PCmover/releases/tag/v11.3.1015.1802">
     <img src="https://img.shields.io/badge/DOWNLOAD-PCmover-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download PCmover">
   </a>
 </p>
